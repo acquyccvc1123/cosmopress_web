@@ -1,0 +1,27 @@
+body{
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0, 0, 0, 0.6),
+            rgba(166, 166, 166, 0.5)
+        ),
+        /* url('./img/Gemini_Generated_Image_bd275f830a23619e.png'); */
+}
+
+.imgDetail{
+    height: 70vh;
+    object-fit: cover;
+}
+
+.imgNew{
+    height: 200px;
+    object-fit: cover;
+}
+
+.newContent{
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 75px;
+}
